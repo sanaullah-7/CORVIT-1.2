@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Petals & Picks · sign in / sign up</title>
+  <!-- Font Awesome (free icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body>
+<div class="card">
+  <!-- left: branding -->
+  <div class="brand-panel">
+    <div class="logo">
+      <i class="fas fa-seedling"></i> Petals & Picks
+    </div>
+    <h1>Every Bloom <br><span>tells a story</span></h1>
+    <div class="tagline">
+      <i class="fas fa-rose"></i> from morning roses to cheerful sunflowers, 
+      each petal whispers a tale of nature's beauty. 
+      Discover the perfect bouquet.
+    </div>
+    <div class="explore-btn">
+      <i class="fas fa-leaf"></i> Explore flowers
+    </div>
+    <div class="floral-quote">
+      <i class="fas fa-spa"></i> 
+      <span>Declare offers & personalized floral experiences.</span>
+    </div>
+    <div style="margin-top:1.2rem; display:flex; gap:0.8rem; flex-wrap:wrap;">
+      <span style="background:rgba(200,170,145,0.15); padding:0.4rem 1rem; border-radius:40px; font-size:0.75rem; color:#5a4332; border:1px solid rgba(180,140,110,0.2);">
+        <i class="fas fa-check-circle" style="color:#a56b4b;"></i> 100% fresh
+      </span>
+      <span style="background:rgba(200,170,145,0.15); padding:0.4rem 1rem; border-radius:40px; font-size:0.75rem; color:#5a4332; border:1px solid rgba(180,140,110,0.2);">
+        <i class="fas fa-truck" style="color:#a56b4b;"></i> same-day delivery
+      </span>
+    </div>
+  </div>
+
+  <!-- right: forms -->
+  <div class="form-panel">
+    <div class="form-toggle">
+      <button class="toggle-btn active" id="signinTab" data-form="signin">Sign in</button>
+      <button class="toggle-btn" id="signupTab" data-form="signup">Sign up</button>
+    </div>
+
+    <!-- SIGN IN FORM -->
+    <form id="signinForm" class="auth-form">
+      <div class="form-group">
+        <label for="signinEmail"><i class="far fa-envelope" style="margin-right:6px; color:#a87b61;"></i>Email address</label>
+        <input type="email" id="signinEmail" placeholder="Enter your email address" value="demo@petals.com">
+      </div>
+      <div class="form-group">
+        <label for="signinPassword"><i class="fas fa-lock" style="margin-right:6px; color:#a87b61;"></i>Password</label>
+        <input type="password" id="signinPassword" placeholder="Create your password" value="petals123">
+      </div>
+      <div class="action-row">
+        <span class="link"><i class="far fa-question-circle"></i> Forgot?</span>
+        <span class="link" style="font-weight:400;"> </span>
+      </div>
+      <button type="submit" class="btn-primary"><i class="fas fa-sign-in-alt" style="margin-right:8px;"></i>Sign in</button>
+      <div class="divider">or continue with</div>
+      <div class="social-btns">
+        <button type="button" class="social-btn"><i class="fab fa-google"></i> Google</button>
+        <button type="button" class="social-btn"><i class="fab fa-facebook-f"></i> Facebook</button>
+      </div>
+      <div id="signinMessage" class="form-message"></div>
+    </form>
+
+    <!-- SIGN UP FORM -->
+    <form id="signupForm" class="auth-form hidden">
+      <div class="form-group">
+        <label for="signupFullname"><i class="far fa-user" style="margin-right:6px; color:#a87b61;"></i>Full name</label>
+        <input type="text" id="signupFullname" placeholder="David Golight" value="David Golight">
+      </div>
+      <div class="form-group">
+        <label for="signupEmail"><i class="far fa-envelope" style="margin-right:6px; color:#a87b61;"></i>Email address</label>
+        <input type="email" id="signupEmail" placeholder="Enter your email address" value="david@petals.com">
+      </div>
+      <div class="form-group">
+        <label for="signupPassword"><i class="fas fa-lock" style="margin-right:6px; color:#a87b61;"></i>Password</label>
+        <input type="password" id="signupPassword" placeholder="Create your password" value="welcome123">
+      </div>
+      <div class="action-row">
+        <span class="link"><i class="far fa-check-circle"></i> Accept terms</span>
+        <span class="link"> </span>
+      </div>
+      <button type="submit" class="btn-primary"><i class="fas fa-user-plus" style="margin-right:8px;"></i>Create Account</button>
+      <div class="divider">or continue with</div>
+      <div class="social-btns">
+        <button type="button" class="social-btn"><i class="fab fa-google"></i> Google</button>
+        <button type="button" class="social-btn"><i class="fab fa-facebook-f"></i> Facebook</button>
+      </div>
+      <div id="signupMessage" class="form-message"></div>
+    </form>
+  </div>
+</div>
+
+
+</body>
+</html>
